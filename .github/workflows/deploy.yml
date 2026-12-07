@@ -41,7 +41,9 @@ jobs:
 
       # 4. 构建 MkDocs
       - name: Build MkDocs
-        run: mkdocs build
+        run: |
+          mkdocs build --strict
+          python scripts/audit_rendering.py
 
       # 5. 配置 Pages 环境
       - name: Setup Pages

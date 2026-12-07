@@ -1,144 +1,90 @@
-# 有用资源 📖
+﻿<div class="resource-page" markdown="1">
 
-整理了我在学习编程过程中发现的优质资源，包括官方文档、在线课程、社区等。
+# 写作与语言
 
-## 📚 官方文档
+从 PDF 处理、文档排版到词语查询，把写作中常用的几个环节放在一起。
 
-### Python
-- **[Python.org](https://www.python.org/)** ⭐⭐⭐⭐⭐
-  - 官方文档和教程
-  - 最新版本更新信息
-  - 标准库参考
+[全部资源](index.md) · [编程与数据](development-tools.md) · [图形与素材](tutorials.md) · [AI 评测与模型](ai-resources.md)
+{ .resource-path }
 
-- **[Python Package Index (PyPI)](https://pypi.org/)** ⭐⭐⭐⭐⭐
-  - 第三方包仓库
-  - 包的文档和使用说明
+## PDF 处理
 
-### Web开发
-- **[MDN Web Docs](https://developer.mozilla.org/)** ⭐⭐⭐⭐⭐
-  - HTML、CSS、JavaScript权威参考
-  - 浏览器兼容性信息
-  - 最佳实践指南
+### [iLovePDF](https://www.ilovepdf.com/zh-cn)
 
-- **[W3Schools](https://www.w3schools.com/)** ⭐⭐⭐⭐
-  - 适合初学者的教程
-  - 在线代码编辑器
-  - 简明易懂的例子
+合并、拆分、压缩 PDF，调整页面顺序，或在 PDF 与其他文档格式之间转换。适合整理报告、讲义和提交材料。
 
-## 🎓 在线学习平台
+<span class="resource-meta">文件处理 · PDF</span>
 
-### 免费资源
-- **[Codecademy](https://www.codecademy.com/)** ⭐⭐⭐⭐
-  - 交互式编程教程
-  - 多种编程语言
-  - 项目实战
+## 文档排版
 
-- **[freeCodeCamp](https://www.freecodecamp.org/)** ⭐⭐⭐⭐⭐
-  - 完全免费
-  - 全栈开发课程
-  - 认证项目
+### [Typst](https://typst.app/)
 
-### 视频课程
-- **[YouTube](https://www.youtube.com/)** ⭐⭐⭐⭐
-  - 免费编程教程
-  - 技术分享视频
-  - 项目实战演示
+用标记语法编写带公式、图表和参考文献的文档。可从[官方文档](https://typst.app/docs/)查看语法和排版规则。
 
-## 🌐 技术社区
+<span class="resource-meta">排版系统 · 官方入口</span>
 
-### Stack Overflow ⭐⭐⭐⭐⭐
-- **用途**: 编程问题求助
-- **特点**: 社区活跃，回答质量高
-- **建议**: 提问前先搜索，描述问题要详细
+### [Typst 中文小蓝书](https://typst-doc-cn.github.io/tutorial/)
 
-### GitHub ⭐⭐⭐⭐⭐
-- **用途**: 代码托管、开源项目
-- **学习方式**: 
-  - 阅读优秀项目源码
-  - 参与开源贡献
-  - 关注技术趋势
+从示例入手学习 Typst 的中文教程。属于社区资料，遇到语法差异时以官方文档为准。
 
-### Reddit编程板块 ⭐⭐⭐⭐
-- **r/Python**: Python相关讨论
-- **r/webdev**: Web开发交流
-- **r/programming**: 编程综合话题
+<span class="resource-meta">入门教程 · 中文社区资料</span>
 
-## 📖 推荐书籍
+### [Overleaf](https://www.overleaf.com/)
 
-### Python
-- **《Python编程：从入门到实践》** ⭐⭐⭐⭐⭐
-  - 适合初学者
-  - 项目驱动学习
-  - 理论与实践结合
+在浏览器中编辑和协作编写 LaTeX 文档。适合已有 LaTeX 模板、需要共同修改的报告或论文。
 
-- **《流畅的Python》** ⭐⭐⭐⭐⭐
-  - 进阶必读
-  - 深入Python特性
-  - 提升代码质量
+<span class="resource-meta">在线编辑器 · LaTeX</span>
 
-### Web开发
-- **《HTML & CSS设计与构建网站》** ⭐⭐⭐⭐
-  - 图文并茂
-  - 适合视觉学习者
-  - 实例丰富
+## 表格、公式与引用
 
-## 🎯 算法与数据结构
+### [LaTeX Tables Editor](https://www.latex-tables.com/)
 
-### 在线平台
-- **[LeetCode](https://leetcode.com/)** ⭐⭐⭐⭐⭐
-  - 算法题库
-  - 面试准备
-  - 多语言支持
+用表格界面编辑内容和边框，再导出排版代码。支持 LaTeX、Typst、Markdown 等格式。
 
-- **[HackerRank](https://www.hackerrank.com/)** ⭐⭐⭐⭐
-  - 编程挑战
-  - 技能认证
-  - 求职准备
+<span class="resource-meta">表格生成 · 多种输出格式</span>
 
-### 可视化工具
-- **[VisuAlgo](https://visualgo.net/)** ⭐⭐⭐⭐⭐
-  - 算法动画演示
-  - 帮助理解原理
-  - 支持多种算法
+### [SimpleTex](https://simpletex.cn/)
 
-## 🔧 实用工具网站
+将公式图片识别为可编辑的公式代码。转写后核对上下标、符号与矩阵内容，再放入文档。
 
-### 代码分享
-- **[CodePen](https://codepen.io/)** ⭐⭐⭐⭐
-  - 前端代码展示
-  - 在线编辑器
-  - 社区作品欣赏
+<span class="resource-meta">公式识别 · 中文</span>
 
-### 正则表达式
-- **[RegExr](https://regexr.com/)** ⭐⭐⭐⭐⭐
-  - 正则表达式测试
-  - 语法说明
-  - 实例库
+### [BibTeX.com](https://www.bibtex.com/)
 
-### 颜色工具
-- **[Coolors](https://coolors.co/)** ⭐⭐⭐⭐
-  - 配色方案生成
-  - 色彩搭配建议
+查询 BibTeX 条目类型、字段和引用样式，也提供格式转换入口。适合整理参考文献时查一个具体格式。
 
-## 📱 移动应用
+<span class="resource-meta">参考文献 · 英文</span>
 
-### SoloLearn ⭐⭐⭐⭐
-- 移动端编程学习
-- 碎片时间利用
-- 社区互动
+## 翻译与表达
 
-### Grasshopper ⭐⭐⭐
-- JavaScript入门
-- 游戏化学习
-- Google出品
+### [DeepL](https://www.deepl.com/translator)
 
-## 💡 使用建议
+多语言文本翻译入口。适合阅读时理解句意，或写作时比较不同表达；专业术语仍需结合上下文核对。
 
-1. **收藏但不囤积** - 选择适合自己的资源深入学习
-2. **实践优于理论** - 看教程的同时要动手编码
-3. **加入社区** - 与其他学习者交流经验
-4. **持续更新** - 关注新技术和最佳实践
+<span class="resource-meta">翻译工具 · 多语言</span>
 
----
+### [SKELL](https://skell.sketchengine.eu/)
 
-*好的资源是学习路上的明灯，但最重要的还是持续的实践和思考。*
+通过语料例句和搭配查询，观察英文词语在句子里怎样使用。适合区分近义表达、检查动词与介词搭配。
+
+<span class="resource-meta">例句与搭配 · 英文</span>
+
+### [keybr](https://www.keybr.com/)
+
+键盘打字练习。适合练习英文输入时的准确率与指法。
+
+<span class="resource-meta">输入练习 · 英文</span>
+
+### [Grammarly](https://www.grammarly.com/)
+
+检查英文拼写、语法与表达，辅助修改邮件、报告或文章段落。适合已有初稿后，逐项检查和调整措辞。
+
+<span class="resource-meta">写作辅助 · 英文</span>
+
+### [Ludwig](https://ludwig.guru/)
+
+结合真实例句查询英文表达，比较一个词组或句子在不同上下文中的用法。适合写作时确认措辞，再回到原句判断是否合适。
+
+<span class="resource-meta">表达查询 · 英文例句</span>
+
+</div>

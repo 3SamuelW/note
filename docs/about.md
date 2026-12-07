@@ -12,7 +12,7 @@ Having learned so much from others' shared notes and resources, I'm excited to g
 
 - 🐙 **GitHub**: [3SamuelW](https://github.com/3SamuelW)
 - 📧 **Email**: [3samuelw@gmail.com](mailto:3samuelw@gmail.com)
-- 🌐 **网站**: https://3samuelw.github.io/note/
+- 🌐 **个人主页**: [3samuelw.github.io](https://3samuelw.github.io/)
 
 ## 📈 关于这个网站
 

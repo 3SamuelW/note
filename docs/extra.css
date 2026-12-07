@@ -28,76 +28,35 @@ h1 {
   padding-bottom: 0.3em;
 }
 
-/* 现有样式保持不变 */
-
-/* 首页卡片样式 */
-.home-cards {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-  gap: 1rem;
-  margin: 2rem 0;
+/* Shared reading components for course, lab and language notes. */
+.md-typeset blockquote {
+  margin-block: .75em;
+  padding-left: .8em;
 }
-
-.home-card {
-  background: var(--md-default-bg-color);
-  border: 1px solid var(--md-default-fg-color--lightest);
-  border-radius: 8px;
-  padding: 1.5rem;
-  transition: transform 0.2s ease;
+.md-typeset blockquote.solution {
+  padding: .35em .8em;
+  border-color: var(--md-primary-fg-color);
+  background: var(--md-code-bg-color);
+  color: var(--md-default-fg-color);
 }
-
-.home-card:hover {
-  transform: translateY(-4px);
-  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+.md-typeset blockquote.solution > .answer {
+  padding-left: 0;
+  border-left: 0;
 }
-
-/* 首页卡片链接样式 */
-.home-card h3 a {
-  color: var(--md-primary-fg-color);
-  text-decoration: none;
-  font-weight: bold;
-  transition: color 0.3s ease;
+.md-typeset .admonition, .md-typeset details {
+  margin-block: .85em;
+  font-size: .95em;
+  line-height: 1.6;
 }
-
-.home-card h3 a:hover {
-  color: var(--md-accent-fg-color);
-  text-decoration: underline;
-}
-
-.home-card ul li a {
-  color: var(--md-default-fg-color--light);
-  text-decoration: none;
-  transition: color 0.3s ease;
-}
-
-.home-card ul li a:hover {
-  color: var(--md-primary-fg-color);
-  text-decoration: underline;
-}
-
-/* 增强整个卡片的可点击感 */
-.home-card {
-  cursor: pointer;
-  position: relative;
-}
-
-.home-card::before {
-  content: '';
-  position: absolute;
-  top: 0;
-  left: 0;
-  right: 0;
-  bottom: 0;
-  background: linear-gradient(45deg, transparent 90%, var(--md-primary-fg-color--lightest) 100%);
-  opacity: 0;
-  transition: opacity 0.3s ease;
-  border-radius: 8px;
-  pointer-events: none;
-}
-
-.home-card:hover::before {
-  opacity: 1;
-}
+.md-typeset pre { margin-block: .75em; }
+.md-typeset pre > code { line-height: 1.5; }
+.md-typeset .highlight { margin-block: .75em; }
+.md-typeset .highlight pre { margin: 0; }
+.md-typeset table:not([class]) { line-height: 1.55; }
+.md-typeset table:not([class]) th { vertical-align: top; }
+.md-typeset table:not([class]) td > :first-child { margin-top: 0; }
+.md-typeset table:not([class]) td > :last-child { margin-bottom: 0; }
+.md-typeset figcaption { margin-block: .4em .8em; line-height: 1.5; }
 
 /* 代码块增强 */
 .highlight {
@@ -110,9 +69,111 @@ h1 {
   align-items: center;
 }
 
-/* 响应式优化 */
-@media (max-width: 768px) {
-  .home-cards {
-    grid-template-columns: 1fr;
-  }
+/* Keep long equations, code and tables inside the reading column. */
+.md-content, .md-content__inner { min-width: 0; }
+.md-typeset { line-height: 1.65; overflow-wrap: break-word; }
+.md-typeset p { margin-block: .65em; }
+.md-typeset ul, .md-typeset ol { margin-block: .55em; }
+.md-typeset li { margin-bottom: .2em; }
+.md-typeset li > p { margin-block: .3em; }
+.md-typeset li > ul, .md-typeset li > ol { margin-block: .2em; }
+.md-typeset hr { margin-block: 1.2em; }
+.md-typeset table:not([class]) th,
+.md-typeset table:not([class]) td { padding: .65em .9em; }
+.md-typeset div.arithmatex { overflow-x: auto; overflow-y: hidden; padding-block: .4rem; }
+.md-typeset mjx-container { max-width: 100%; }
+.md-typeset img { max-width: 100%; height: auto; }
+.md-typeset h1 { color: var(--md-primary-fg-color); border-color: var(--md-primary-fg-color); }
+.md-typeset .grid { grid-auto-flow: row; grid-template-columns: repeat(auto-fit, minmax(min(100%, 16rem), 1fr)); }
+.md-typeset [dir="rtl"] { text-align: start; }
+@media print {
+  .md-typeset div.arithmatex { overflow: visible; }
+}
+
+/* A consistent hierarchy without filling the TOC with exercise numbers. */
+.md-typeset h1 { margin-bottom: 1em; }
+.md-typeset h2 { margin-top: 1.65em; margin-bottom: .65em; padding-bottom: .3em; border-bottom: 1px solid var(--md-default-fg-color--lightest); font-weight: 650; }
+.md-typeset h3 { margin-top: 1.35em; margin-bottom: .5em; font-weight: 650; }
+.md-typeset h4, .md-typeset h5 { margin-top: 1.1em; margin-bottom: .4em; line-height: 1.6; }
+.md-typeset .question { margin-top: 1.6em; font-weight: 600; list-style: none; }
+.md-typeset .question::before { content: none; }
+.md-typeset .question-options { list-style: none; margin-left: 0; padding-left: 0; }
+.md-typeset .question-options > li { margin-left: 0; padding-left: .6em; }
+.md-typeset .question-options > li > p { margin-block: .3em; }
+.md-typeset .answer { margin-top: 1em; margin-bottom: .45em; padding-left: .75em; border-left: 3px solid var(--md-primary-fg-color); }
+.md-typeset .explanation { margin-top: .45em; color: var(--md-default-fg-color); }
+
+body { font-family: system-ui, -apple-system, "Segoe UI", "Microsoft YaHei", sans-serif; }
+.md-typeset code, .md-typeset pre { font-family: Consolas, "Cascadia Code", monospace; }
+
+.md-typeset .exercise-section {
+  display: block;
+  margin-top: 2.2rem;
+  padding: .65rem .85rem;
+  border-left: .2rem solid var(--md-primary-fg-color);
+  border-radius: .15rem;
+  background: var(--md-code-bg-color);
+  color: var(--md-default-fg-color);
+  font-size: 1.08rem;
+  font-weight: 700;
+}
+
+/* Compact exercises while retaining separate, readable answer paragraphs. */
+.md-typeset .question { margin-top: 1em; margin-bottom: .4em; line-height: 1.6; }
+.md-typeset .question-options { margin-top: .25em; margin-bottom: .5em; }
+.md-typeset .question-options > li { margin-top: .1em; margin-bottom: .1em; line-height: 1.6; }
+.md-typeset .question-options > li > p { margin-block: .1em; }
+.md-typeset .answer { margin-top: .5em; margin-bottom: .2em; }
+.md-typeset .explanation { margin-top: .2em; margin-bottom: .65em; line-height: 1.65; }
+.md-typeset .question-divider { margin-block: .85em; }
+.md-typeset .exercise-section { margin-top: 1.5rem; margin-bottom: .75rem; padding-block: .45rem; }
+
+/* Resource directory: quiet typography and compact rows, scoped to tools pages. */
+.md-typeset .resource-page h1 {
+  padding-bottom: .4em;
+  border-bottom: 1px solid var(--md-default-fg-color--lightest);
+  color: var(--md-default-fg-color);
+  font-weight: 650;
+  letter-spacing: -.02em;
+}
+.md-typeset .resource-lead { max-width: 36em; font-size: .9rem; line-height: 1.75; }
+.md-typeset .resource-page h2 { margin-top: 1.7em; font-size: 1.08rem; }
+.md-typeset .resource-page h3 { margin-top: 1.3em; margin-bottom: .3em; font-size: .85rem; }
+.md-typeset .resource-page h3 + p { margin-top: .3em; max-width: 47em; }
+.md-typeset .resource-meta { color: var(--md-default-fg-color--light); font-size: .64rem; }
+.md-typeset .resource-page p:has(> .resource-meta) { margin-top: -.15em; margin-bottom: 1.2em; }
+.md-typeset .resource-path { margin-block: 1em 1.5em; font-size: .7rem; }
+.md-typeset .resource-collections {
+  display: grid;
+  grid-template-columns: minmax(8rem, 1fr) minmax(0, 2fr);
+  margin-block: 1.5rem;
+  counter-reset: collection;
+}
+.md-typeset .resource-collections h2,
+.md-typeset .resource-collections p {
+  margin: 0;
+  padding: .85rem 0;
+  border-top: 1px solid var(--md-default-fg-color--lightest);
+}
+.md-typeset .resource-collections h2 { font-size: .82rem; border-bottom: 0; }
+.md-typeset .resource-collections h2::before {
+  counter-increment: collection;
+  content: "0" counter(collection);
+  margin-right: .6rem;
+  color: var(--md-default-fg-color--light);
+  font-size: .6rem;
+  font-weight: 400;
+}
+.md-typeset .resource-collections p { font-size: .75rem; color: var(--md-default-fg-color--light); }
+.md-typeset .resource-footnote {
+  margin-top: 1.5rem;
+  padding-top: .8rem;
+  border-top: 1px solid var(--md-default-fg-color--lightest);
+  font-size: .68rem;
+  color: var(--md-default-fg-color--light);
+}
+@media (max-width: 600px) {
+  .md-typeset .resource-collections { grid-template-columns: 1fr; }
+  .md-typeset .resource-collections h2 { padding-bottom: .2rem; }
+  .md-typeset .resource-collections p { border-top: 0; padding-top: .15rem; padding-bottom: .8rem; }
 }

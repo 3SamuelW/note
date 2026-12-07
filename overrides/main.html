@@ -1,0 +1,17 @@
+{% extends "base.html" %}
+
+{% block extrahead %}
+  {{ super() }}
+  <script>
+    // A newly opened page starts in daylight; the theme toggle remains usable.
+    // This runs before Material restores its palette, avoiding a dark first paint.
+    __md_set("__palette", {
+      index: 0,
+      color: {
+        scheme: "{{ config.theme.palette[0].scheme }}",
+        primary: "{{ config.theme.palette[0].primary }}",
+        accent: "{{ config.theme.palette[0].accent }}"
+      }
+    });
+  </script>
+{% endblock %}

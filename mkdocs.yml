@@ -5,6 +5,8 @@ site_description: "记录并分享我的学习与项目经历"
 
 theme:
   name: material
+  custom_dir: overrides
+  font: false
   language: zh
   palette:
     - scheme: default
@@ -32,10 +34,10 @@ theme:
 
 extra_css:
   - extra.css
+  - home.css
 extra_javascript:
   - extra.js
-  - https://cdn.jsdelivr.net/npm/mermaid@10/dist/mermaid.min.js
-  - https://unpkg.com/mathjax@3/es5/tex-mml-chtml.js
+  - assets/vendor/mathjax/tex-chtml-full.js
 
 nav:
   - 🏠 首页: index.md
@@ -56,6 +58,9 @@ nav:
       - 缘起: notes/cs/signup.md
       - 大数据分析与应用:
         - 课程笔记: notes/cs/MassiveDatasets/notes.md
+      - 离散数学及其应用:
+        - 考前快速回顾: notes/cs/discrete-mathematics/review.md
+        - 阶段性测试题目选: notes/cs/discrete-mathematics/exercises.md
     - 语言学习 🌏:
       - 阿拉伯语/العربية:
         - 学习笔记: notes/lan/arabic/arabic.md
@@ -73,9 +78,10 @@ nav:
     - SenseUs传感器比赛: projects/trusense/TRD_TruSense.pdf
   - 🛠️ 工具资源:
     - tools/index.md
-    - 开发工具: tools/development-tools.md
-    - 有用资源: tools/useful-resources.md
-    - 教程收集: tools/tutorials.md
+    - 编程与数据: tools/development-tools.md
+    - 写作与语言: tools/useful-resources.md
+    - 图形与素材: tools/tutorials.md
+    - AI 评测与模型: tools/ai-resources.md
   - 👤 关于我: about.md
 
 plugins:
@@ -86,6 +92,11 @@ plugins:
   - glightbox
 
 markdown_extensions:
+  - toc:
+      toc_depth: 3
+  - tables
+  - footnotes
+  - def_list
   - attr_list
   - admonition
   - md_in_html

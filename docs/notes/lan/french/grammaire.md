@@ -38,9 +38,11 @@
     - Tu **parles** français. → **Parle** français!
     - Nous **parlons** français. → **Parlons** français!
     - **Dépêche/Dépêchons/Dépêchez - toi/nous/vous!**
+
 - **Négatif**
     - Ne **parle** pas en classe!
     - Ne **te/nous/vous dépêche/dépêchons/dépêchez** pas!
+
 - **ATTENTION!**
 
 |  | je | nous | vous |
@@ -57,16 +59,22 @@
     - **j’ai / tu as / il a / nous avons / vous avez / ils ont + participe passé**
     - **Classement I (-é)**
     manger → **mangé**; dîner → **dîné**
+
     - **Classement II (-i)**
     finir → **fini**; choisir → **choisi**
+
     - **Classement III (-u)**
     **connu**(connaître), **cru**(croire), **dû**(devoir), **su**(savoir), **voulu**(vouloir), **pu**(pouvoir), **lu**(lire), **attendu**(attendre), **reçu**(recevoir), **vu**(voir), **fallu**(falloir)
+
     - **Classement IV (-is)**
     prendre → **pris**
+
     - **Classement V (-t)**
     **dit**, **fait**, **écrit**, **offert**(offrir), **ouvert**(ouvrir)
+
     - **Classement VI**
     être→ **été**; avoir → **eu**; mourir → **mort**; naître→ **né**
+
 - **être**
     - *La circulation*
     **arriver → venir → partir → aller → monter → rester → sortir → descendre → tomber → mourir → devenir → naître→ revenir**
@@ -107,8 +115,8 @@
 
 - avoir → **aurai**, être→ **serai**, aller → **irai**, faire → **ferai**, devoir → **devrai**, pouvoir → **pourrai**, savoir → **saurai**, venir → **viendrai**, voir → **verrai**, vouloir → **voudrai**
 - *Il spécial*
-    - Il **faudra **(falloir).
-    - Il **pleuvra **(pleuvoir).
+    - Il **faudra** (falloir).
+    - Il **pleuvra** (pleuvoir).
 
 ---
 
@@ -129,6 +137,7 @@
 
 ---
 <a name="plus-que-parfait"></a>
+
 ## (IX) Plus-que-parfait
 
 - **avoir / être ([l’imparfait](#l’imparfait)) + [participe passé](#participe-passé)**
@@ -146,6 +155,7 @@
 
 ---
 <a name="futur-dans-le-passé"></a>
+
 ## (X) Futur dans le passé
 
 - le **radical** du **[le futur simple](#le-futur-simple)** (*proche de infinitif*) + la **désinence** de **[l’imparfait](#l’imparfait)** (-ais, -ais, -ait, -ions, -iez, -aient)
@@ -165,6 +175,7 @@
 - **aller ([l’imparfait](#l’imparfait)) + infinitif**
     - Le cours **allait commencer**.
     - Ils **allaient dire**.
+
 - ***aller ([l’imparfait](#l’imparfait))**: allais, allais, allait, allions, alliez, allaient*
 
 ---
@@ -174,10 +185,12 @@
 - **venir([l’imparfait](#l’imparfait)) de + infinitif**
     - Vous **veniez de sortir** quand le directeur est venu vous chercher.
     - Élisabeth **venait d’apprendre** que son mari était tombé malade.
+
 - ***venir([l’imparfait](#l’imparfait))**: venais, venais, venait, venions, veniez, venaient*
 
 ---
 <a name="conditionnel-présent"></a>
+
 ## (XIII) Conditionnel présent
 
 - **même que** **X: [Futur dans le passé](#futur-dans-le-passé)**
@@ -194,6 +207,7 @@
 ---
 
 ## (XIV) Conditionnel passé
+
 - **avoir / être ([Conditionnel présent](#conditionnel-présent)) + [participe passé](#participe-passé)**
 
 |                | je                   | tu                   | il                   | elle                  | nous                         | vous                         | ils                     | elles                    |
@@ -203,46 +217,52 @@
 | **se coucher** | me ser**ais** couché | te ser**ais** couché | se ser**ait** couché | se ser**ait** couchée | nous ser**ions** couchés(es) | vous ser**iez** couché(e)(s) | se ser**aient** couchés | se ser**aient** couchées |
 
 - **Emploi 1**: exprime une hypothèse *non réalisée*
-  - **Si qn. + [Plus-que-parfait](#plus-que-parfait), qn. + Conditionnel passé**
-  - *par exemple*: **Si** tu **étais parti** plus tôt, tu n'**aurais** pas **manqué** le train.
+    - **Si qn. + [Plus-que-parfait](#plus-que-parfait), qn. + Conditionnel passé**
+    - *par exemple*: **Si** tu **étais parti** plus tôt, tu n'**aurais** pas **manqué** le train.
 
 - **Emploi 2**: exprime un *regret*
-  - Vous **auriez pu** éviter cette erreur.
+    - Vous **auriez pu** éviter cette erreur.
 
 ## (XV) Subjonctif présent
 
-**1. Emplois principaux**
+### 1. Emplois principaux
 
 - **Volonté / Souhait / Désir / Prière / Ordre / Défense**
-  - Je veux que tu **viennes**.
-  - Je te demande que tu **fasses** tes devoirs.
-  - J’interdis qu’il **parte** sans prévenir.
+    - Je veux que tu **viennes**.
+    - Je te demande que tu **fasses** tes devoirs.
+    - J’interdis qu’il **parte** sans prévenir.
+
 - **Sentiments / Réactions**
-  - **Joie** : Je suis heureux que tu **sois** là.
-  - **Colère** : Je suis fâché que tu **aies** menti.
-  - **Tristesse** : Je suis triste qu’il **soit** parti.
-  - **Surprise** : Je suis surpris qu’elle **sache** ça.
-  - **Regret** : Je regrette que tu ne **puisses** pas venir.
-  - **Peur** : Je crains qu’il ne **fasse** froid.
+    - **Joie** : Je suis heureux que tu **sois** là.
+    - **Colère** : Je suis fâché que tu **aies** menti.
+    - **Tristesse** : Je suis triste qu’il **soit** parti.
+    - **Surprise** : Je suis surpris qu’elle **sache** ça.
+    - **Regret** : Je regrette que tu ne **puisses** pas venir.
+    - **Peur** : Je crains qu’il ne **fasse** froid.
+
 - **Jugement subjectif**
-  - Il est important que tu **étudies**.
-  - C’est dommage qu’il **pleuve**.
+    - Il est important que tu **étudies**.
+    - C’est dommage qu’il **pleuve**.
+
 - **Subordonnées temporelles** (action incertaine ou futur antérieur)
-  - avant que tu **arrives**, je partirai.
-  - jusqu’à ce qu’il **revienne**, reste ici.
+    - avant que tu **arrives**, je partirai.
+    - jusqu’à ce qu’il **revienne**, reste ici.
+
 - **Subordonnées de but**
-  - pour que vous **compreniez**, je répète.
-  - afin qu’elle **réussisse**, nous l’aidons.
+    - pour que vous **compreniez**, je répète.
+    - afin qu’elle **réussisse**, nous l’aidons.
+
 - **Expression d’ordre ou de demande à un tiers**
-  - Qu’il **vienne** immédiatement !
-  - Qu’elle **fasse** silence !
+    - Qu’il **vienne** immédiatement !
+    - Qu’elle **fasse** silence !
+
 - **Négation partielle / incomplète**
-  - Je ne pense pas qu’il **vienne**.
-  - Je doute qu’elle **aille** à la fête.
+    - Je ne pense pas qu’il **vienne**.
+    - Je doute qu’elle **aille** à la fête.
 
 ------
 
-**2. Principaux verbes et locutions introducteurs**
+### 2. Principaux verbes et locutions introducteurs
  *(ceux qui entraînent presque toujours le subjonctif)*
 
 | Verbes / locutions                     | Exemples                                                     |
@@ -261,15 +281,18 @@
 | **conjonctions**                       | **bien que, quoique, pour que, afin que, avant que, à moins que, sans que, de peur que, jusqu’à ce que, à condition que, …** |
 
 !!! tip "*Remarque* : **penser/croire que**"  
+
 	- **affirmation** → *indicatif*  
 		- Je pense que tu **es** prêt.  
 		- Je crois qu’il **vient** ce soir.  
+
 	- **négation ou doute** → *subjonctif*  
 		- Je ne pense pas que tu **sois** prêt.  
 		- Est-ce que tu crois qu’il **vienne** ce soir ?  
 
 ------
-**3. Formation**
+
+### 3. Formation
 
 - **Radical** = 3ᵉ pers. pl. indic. [présent](#present) (ils/elles).
 - **Terminaisons** :
@@ -284,7 +307,8 @@
 | qu**’ils/elles** | **-ent**  | **-issent**  | **-ent**  |
 
 ------
-**4. Verbes réguliers**
+
+### 4. Verbes réguliers
 
 | Verbe      | je          | tu           | il/elle     | nous           | vous          | ils/elles     |
 | ---------- | ----------- | ------------ | ----------- | -------------- | ------------- | ------------- |
@@ -293,7 +317,8 @@
 | **vendre** | vend**e**   | vend**es**   | vend**e**   | vend**ions**   | vend**iez**   | vend**ent**   |
 
 ------
-**5. Verbes irréguliers et radicaux doubles**
+
+### 5. Verbes irréguliers et radicaux doubles
 
 | Verbe       | je          | tu           | il/elle     | nous          | vous         | ils/elles     |
 | ----------- | ----------- | ------------ | ----------- | ------------- | ------------ | ------------- |
@@ -308,5 +333,6 @@
 | **prendre** | prenn**e**  | prenn**es**  | prenn**e**  | pren**ions**  | pren**iez**  | prenn**ent**  |
 
 !!! tip "*Remarque* : pour “venir” et “prendre” le radical change :"
+
 	-  pour *je/tu/il/ils* → *vienn- / prenn-*
 	-  pour *nous/vous* → *ven-   / pren-*

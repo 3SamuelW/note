@@ -179,6 +179,7 @@
 ## 4. 数字与时间
 
 ### 4.1 数字
+
 - **0-20** 的表示
 
 | **0** | **nul** | **1** | **één** | **2** | **twee** | **3** | **drie** |
@@ -200,11 +201,11 @@
 
 
 - **21–99 的构成规则（倒序：个位 + en + 十位）**
-  - **规则：**从 21 开始到 99，荷兰语把**个位**放在前，再加 **-en-**（“和”），最后写**十位**。整个数字通常写作一个连写词（single word）。例如：
-    - **21** = een**en**twintig （literally one-and-twenty）
-    - **34** = vier**en**dertig（four-and-thirty）
-    - **56** = zes**en**vijftig（six-and-fifty）
-    - **99** = negen**en**negentig（nine-and-ninety）
+    - **规则：**从 21 开始到 99，荷兰语把**个位**放在前，再加 **-en-**（“和”），最后写**十位**。整个数字通常写作一个连写词（single word）。例如：
+        - **21** = een**en**twintig （literally one-and-twenty）
+        - **34** = vier**en**dertig（four-and-thirty）
+        - **56** = zes**en**vijftig（six-and-fifty）
+        - **99** = negen**en**negentig（nine-and-ninety）
 
 !!! tip "注意"
 	写作时当个位词以元音结尾（如 twee、drie）为了方便会加分音符（两点，diaeresis）来区分音节：tweeënvijftig / drieënvijftig 等（在现代非正式书写中有时省略点，但正式教材/词表常见）。

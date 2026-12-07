@@ -1,74 +1,121 @@
-# Bienvenue!
-
-## Welcome to my pages! 👋
-
-你好！我是 Samuel，ZJU BME/CS 在读本科学生，希望在这里与你分享我的学习生活。
-
+﻿---
+title: 首页
+hide:
+  - navigation
+  - toc
 ---
 
-## 🎯 网站导航
+<div class="note-home" markdown="1">
 
-<div class="home-card">
-  <h3>📝 <a href="notes/">课程笔记</a></h3>
-  <p>记录并持续更新我参与的 ZJU 课程笔记与相关资料</p>
-  <ul>
-    <li><strong><a href="notes/bme/engineering-physiology/">工程生理学</a></strong>：收录有课程笔记、习题、配套教材等内容</li>
-    <li><strong><a href="notes/lan/french/grammaire/">法语时态笔记</a></strong>：收录法语 I 至法语 IV 课程所学的全部时态</li>
-    <li><strong><a href="notes/bci/">BCI 学习记录</a></strong>：记录有关脑机接口的知识学习笔记和心得</li>
-  </ul>
+<section class="home-hero" markdown="1">
+
+<div class="home-hero-copy" markdown="1">
+
+<p class="home-eyebrow">SAMUEL'S NOTEBOOK</p>
+
+# 学习笔记
+
+<p class="home-intro">整理课堂上的问题，也记录课本之外的探索。<br>课程笔记、考前回顾与习题解析，放在这里慢慢积累。</p>
+
+[个人主页 ↗](https://3samuelw.github.io/) · [关于我](about.md)
+{ .home-hero-links }
+
 </div>
 
-<div class="home-card">
-  <h3>🚀 <a href="projects/">项目展示</a></h3>
-  <p>展示我曾参与过的部分项目，包括：</p>
-  <ul>
-    <li><strong><a href="projects/trusense/TRD_TruSense.pdf" target="_blank">SenseUs Competition</a></strong>：参与ZJU的TruSense团队制作以肌酐为核心的急性肾衰竭传感器参与荷兰埃因霍温理工大学比赛</li>
-    <li><strong><a href="./">开源贡献</a></strong>：制作此网站用于学术分享和交流，亦可访问<a href="https://github.com/3SamuelW?tab=repositories" target="_blank" rel="noopener noreferrer">Github主页仓库</a></li> 
-  </ul>
-</div>
-
-<div class="home-cards">
-  <div class="home-card">
-    <h3>📝 <a href="notes/">课程笔记</a></h3>
-    <p>记录并持续更新我参与的 ZJU 课程笔记与相关资料</p>
-    <ul>
-      <li><strong><a href="notes/bme/engineering-physiology/">工程生理学</a></strong>：收录有课程笔记、习题、配套教材等内容</li>
-      <li><strong><a href="notes/lan/french/grammaire/">法语时态笔记</a></strong>：收录法语 I 至法语 IV 课程所学的全部时态</li>
-      <li><strong><a href="notes/bci/">BCI 学习记录</a></strong>：记录有关脑机接口的知识学习笔记和心得</li>
-    </ul>
-  </div>
-
-  <div class="home-card">
-    <h3>🚀 <a href="projects/">项目展示</a></h3>
-    <p>展示我曾参与过的部分项目，包括：</p>
-    <ul>
-      <li><strong><a href="projects/trusense/TRD_TruSense.pdf" target="_blank" rel="noopener noreferrer">SenseUs Competition</a></strong>：参与ZJU的TruSense团队制作以肌酐为核心的急性肾衰竭传感器参与荷兰埃因霍温理工大学比赛</li>
-      <li><strong><a href="./">开源贡献</a></strong>：制作此网站用于学术分享和交流，亦可访问<a href="https://github.com/3SamuelW?tab=repositories" target="_blank" rel="noopener noreferrer">Github主页仓库</a></li>
-    </ul>
-  </div>
-
-  <div class="home-card">
-    <h3>🛠️ <a href="tools/">工具资源</a></h3>
-    <p>分享有用的开发工具、教程和资源</p>
-    <ul>
-      <li><a href="tools/development-tools/">开发工具推荐</a></li>
-      <li><a href="tools/useful-resources/">学习资源整理</a></li>
-      <li><a href="tools/tutorials/">实用教程收集</a></li>
-    </ul>
+<div class="home-notebook" aria-hidden="true">
+  <div class="notebook-back"></div>
+  <div class="notebook-page">
+    <span class="notebook-label">FIELD NOTES</span>
+    <span class="notebook-line"></span>
+    <span class="notebook-title">Learning,<br>one page<br>at a time.</span>
+    <span class="notebook-mark">BME / CS / LANGUAGES / BCI</span>
   </div>
 </div>
----
 
-> 💡 **提示**: 使用左侧导航栏浏览不同分类的内容，或使用搜索功能快速找到你需要的信息！
+</section>
 
-!!! quote "Je crois que"
-千里之行，始于足下
+## 内容索引
 
----
+<div class="home-catalog" markdown="1">
 
-> 🚀
-> **欢迎来到我的学习世界！**
-> **Welcome to my learning journey!**
-> **Bienvenue dans mon univers d’apprentissage !**
-> **مرحبًا بكم في عالمي الدراسي!**
-> **Welkom in mijn leerwereld!**
+<section class="home-topic" markdown="1">
+
+<div class="home-topic-heading" markdown="1">
+
+<span class="home-topic-number" aria-hidden="true">01</span>
+
+### 生物医学工程
+
+<span class="home-topic-caption">Biomedical Engineering</span>
+
+</div>
+
+- [工程生理学](notes/bme/engineering-physiology/notes-online.md)
+- [微机原理](notes/bme/micro-computer/reports.md)
+- [模式识别与机器学习](notes/bme/machine-learning/mode-recog-machine-learning.md)
+- [硬件描述语言](notes/bme/hdl/HDL_review.md)
+
+</section>
+
+<section class="home-topic" markdown="1">
+
+<div class="home-topic-heading" markdown="1">
+
+<span class="home-topic-number" aria-hidden="true">02</span>
+
+### 计算机科学
+
+<span class="home-topic-caption">Computer Science</span>
+
+</div>
+
+- [大数据分析与应用](notes/cs/MassiveDatasets/notes.md)
+- [离散数学](notes/cs/discrete-mathematics/review.md)
+
+</section>
+
+<section class="home-topic" markdown="1">
+
+<div class="home-topic-heading" markdown="1">
+
+<span class="home-topic-number" aria-hidden="true">03</span>
+
+### 语言学习
+
+<span class="home-topic-caption">Languages</span>
+
+</div>
+
+- [法语时态与语法](notes/lan/french/grammaire.md)
+- [荷兰语](notes/lan/dutch/dutch.md)
+
+</section>
+
+<section class="home-topic" markdown="1">
+
+<div class="home-topic-heading" markdown="1">
+
+<span class="home-topic-number" aria-hidden="true">04</span>
+
+### 脑与认知
+
+<span class="home-topic-caption">Brain–Computer Interface</span>
+
+</div>
+
+- [神经科学基础与疾病](notes/bci/neuroscience/notes.md)
+
+</section>
+
+</div>
+
+<div class="home-bottom" markdown="1">
+
+<p class="home-bottom-note">笔记之外</p>
+
+[工具与资源 →](tools/index.md) [项目记录 →](projects/index.md)
+{ .home-links }
+
+</div>
+
+</div>

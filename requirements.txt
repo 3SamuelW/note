@@ -1,5 +1,6 @@
-mkdocs
-mkdocs-material
-mkdocs-git-revision-date-localized-plugin
-ghp-import
-mkdocs-glightbox
+mkdocs==1.6.1
+mkdocs-material==9.6.15
+mkdocs-git-revision-date-localized-plugin==1.4.7
+ghp-import==2.1.0
+mkdocs-glightbox==0.5.3
+pymdown-extensions==10.16

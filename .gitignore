@@ -1,26 +1,46 @@
-# Python cache
+# Python caches and local environments
 __pycache__/
 *.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+/.venv/
+/venv/
+/env/
+/.local-packages/
 
 # macOS
 *.DS_Store
+Thumbs.db
+Desktop.ini
 
 # Vim swap
 *.swp
-
-# Virtual environments
-/env/
-/venv/
-
-# MyPy cache
-.mypy_cache/
+*.swo
 
 # Build outputs
 /build/
 /site/
+/dist/
+node_modules/
+.cache/
+.npm/
 
 # Temporary scripts, tools and local docs
 /temp/
+/tmp/
+/RENDERING-NOTES.txt
+*.log
+*.tmp
+*.temp
+
+# Local environment settings; keep shareable examples
+.env
+.env.*
+!.env.example
+!.env.template
 
 # Optional: IDE settings
 .vscode/

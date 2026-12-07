@@ -1,124 +1,46 @@
-# 开发工具 💻
+﻿<div class="resource-page" markdown="1">
 
-这里推荐我在编程学习中使用的各种开发工具，包括编辑器、环境管理、调试工具等。
+# 编程与数据
 
-## 📝 代码编辑器
+语法速查、完整教程和数据处理参考，分别解决不同阶段的问题。
 
-### Visual Studio Code ⭐⭐⭐⭐⭐
-- **简介**: 微软开发的免费代码编辑器
-- **优点**: 插件丰富、界面美观、性能优秀
-- **推荐插件**:
-  - Python Extension Pack
-  - Prettier - Code formatter
-  - GitLens
-  - Live Server
+[全部资源](index.md) · [写作与语言](useful-resources.md) · [图形与素材](tutorials.md) · [AI 评测与模型](ai-resources.md)
+{ .resource-path }
 
-### PyCharm ⭐⭐⭐⭐
-- **简介**: JetBrains出品的Python专业IDE
-- **优点**: 调试功能强大、代码提示智能
-- **适用**: Python开发专用
+## 随手查询
 
-## 🐍 Python环境管理
+### [QuickRef](https://quickref.me/)
 
-### Anaconda ⭐⭐⭐⭐⭐
-```bash
-# 创建新环境
-conda create -n myenv python=3.9
-# 激活环境
-conda activate myenv
-# 安装包
-conda install pandas numpy matplotlib
-```
+语言语法、终端命令和常用工具的速查表。适合已经知道要做什么，只需要查一段写法或参数的时候。
 
-### pip + venv ⭐⭐⭐⭐
-```bash
-# 创建虚拟环境
-python -m venv myenv
-# 激活环境 (Windows)
-myenv\Scripts\activate
-# 安装依赖
-pip install -r requirements.txt
-```
+<span class="resource-meta">速查表 · 英文</span>
 
-## 🌐 Web开发工具
+### [进制转换器](https://c.runoob.com/front-end/58/)
 
-### 浏览器开发工具 ⭐⭐⭐⭐⭐
-- **Chrome DevTools**: 调试JavaScript、CSS，性能分析
-- **Firefox Developer Tools**: 网格布局调试
+在常见进制之间转换数值。用于核对二进制、十进制和十六进制表示。
 
-### Live Server ⭐⭐⭐⭐
-- **功能**: 本地HTTP服务器，实时重载
-- **安装**: VS Code插件或npm全局安装
+<span class="resource-meta">在线工具 · 中文</span>
 
-## 🔧 版本控制
+## 按章节学习
 
-### Git ⭐⭐⭐⭐⭐
-```bash
-# 基础命令
-git init
-git add .
-git commit -m "Initial commit"
-git push origin main
-```
+### [廖雪峰 Python 教程](https://liaoxuefeng.com/books/python/)
 
-### GitHub Desktop ⭐⭐⭐
-- **优点**: 图形界面，新手友好
-- **适用**: 不熟悉命令行的初学者
+从基础语法、函数和模块，延伸到文件处理、数据库与 Web 开发。有连续的章节结构，适合顺着示例动手练习。
 
-## 📱 设计与原型
+<span class="resource-meta">教程 · 中文</span>
 
-### Figma ⭐⭐⭐⭐
-- **用途**: UI设计、原型制作
-- **优点**: 免费、协作友好
+### [Pandas 教程](https://www.runoob.com/pandas/pandas-tutorial.html)
 
-### draw.io ⭐⭐⭐⭐
-- **用途**: 流程图、架构图绘制
-- **优点**: 完全免费、功能强大
+通过示例查阅 Series、DataFrame、文件读写和数据清理。适合处理表格数据时，对照一个具体操作学习。
 
-## 🛡️ 代码质量
+<span class="resource-meta">数据处理 · 中文</span>
 
-### Black (Python) ⭐⭐⭐⭐
-```bash
-# 安装
-pip install black
-# 格式化代码
-black your_script.py
-```
+## 公开课程
 
-### Prettier (Web) ⭐⭐⭐⭐
-```json
-{
-  "semi": true,
-  "singleQuote": true,
-  "tabWidth": 2
-}
-```
+### [李宏毅机器学习课程 · 2022 Spring](https://speech.ee.ntu.edu.tw/~hylee/ml/2022-spring.php)
 
-## 📊 性能测试
+按课程安排查找机器学习的讲义、视频与作业资料。适合系统学习或复习相关概念；这里链接的是 2022 年春季课程，阅读时留意课程年份。
 
-### Lighthouse ⭐⭐⭐⭐⭐
-- **功能**: 网站性能、可访问性评估
-- **使用**: Chrome DevTools内置
+<span class="resource-meta">公开课程 · 机器学习</span>
 
-## 💡 推荐配置
-
-### VS Code 设置
-```json
-{
-  "editor.fontSize": 14,
-  "editor.tabSize": 2,
-  "python.defaultInterpreterPath": "./venv/bin/python",
-  "editor.formatOnSave": true
-}
-```
-
-### Git 全局配置
-```bash
-git config --global user.name "Your Name"
-git config --global user.email "your.email@example.com"
-git config --global init.defaultBranch main
-```
-
----
-
-*好工具事半功倍，选择适合自己的开发环境很重要！*
+</div>
